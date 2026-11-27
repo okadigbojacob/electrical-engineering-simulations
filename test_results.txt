@@ -1,0 +1,14 @@
+test_bad_feeder (__main__.Models.test_bad_feeder) ... ok
+test_bad_transformer (__main__.Models.test_bad_transformer) ... ok
+test_feeder (__main__.Models.test_feeder) ... ok
+test_full_load (__main__.Models.test_full_load) ... ok
+test_half_load (__main__.Models.test_half_load) ... ok
+test_no_load (__main__.Models.test_no_load) ... ok
+test_scaling (__main__.Models.test_scaling) ... ok
+test_zero_current (__main__.Models.test_zero_current) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK
+6 C++ tests passed
