@@ -1,0 +1,3 @@
+Fault current (kA): 4.6188
+Capacity comparison: rating >= calculated current
+Not a complete protection design or equipment approval.
