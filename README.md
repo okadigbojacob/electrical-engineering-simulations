@@ -1,6 +1,6 @@
 # Electrical engineering simulations
 
-Python and C++ demonstration projects for computational electrical engineering, developed with AI assistance using illustrative inputs.
+Python and C++ demonstration projects for computational electrical engineering using illustrative inputs.
 
 [Engineering portfolio (PDF)](https://drive.google.com/file/d/10PyEAByxCzW850-u8awZEPhslYUn_F9J/view?usp=drivesdk) — includes graphs and mathematical methodology.
 
