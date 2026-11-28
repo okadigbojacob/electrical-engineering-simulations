@@ -10,6 +10,7 @@ Computational models for transformer performance, three-phase short-circuit anal
 | Three-phase fault analysis | C++17 | 4.6188 kA symmetrical RMS fault current |
 | Feeder voltage drop and losses | Python | 1.5935% voltage drop, 1200 W loss at 100 A |
 | [Five-bus radial distribution load flow](radial-loadflow/) | MATLAB | Voltage profiles, branch losses and load sensitivity |
+| [DC motor speed control](simulink-dc-motor/) | Simulink | PI feedback and load disturbance response |
 
 ## Project structure
 
@@ -60,3 +61,7 @@ The models use synthetic input parameters and are intended for computational ana
 See [Radial Distribution Load Flow](radial-loadflow/) for the backward/forward sweep solver, load sweep plots and verification checks. Run the study and tests in base MATLAB.
 
 MATLAB Online execution of the combined five-bus load sweep confirmed eight numerical verification checks. The standalone invalid-input test remains unverified in MATLAB.
+
+## Simulink control systems study
+
+See [DC Motor Speed Control](simulink-dc-motor/) for the native model generator and verification routine. Native Simulink execution is pending.
