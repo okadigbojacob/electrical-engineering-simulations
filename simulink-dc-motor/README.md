@@ -23,4 +23,4 @@ The first command creates dc_motor_pi.slx. The second runs the model, compares s
 
 ## Reference results
 
-The analytical post-disturbance equilibrium is 10 rad/s, 11 A, 12 V. Five verification checks are provided; native Simulink execution is pending. The model uses illustrative parameters and ideal voltage actuation (initial command 200 V); a physical drive would require voltage/current limits, anti-windup and controller retuning.
+The analytical post-disturbance equilibrium is 10 rad/s, 11 A, 12 V. The combined model-building and verification script was executed in Simulink Online. All five checks passed, with final speed 10.0000 rad/s and armature current 11.0000 A. The model uses illustrative parameters and ideal voltage actuation (initial command 200 V); a physical drive would require voltage/current limits, anti-windup and controller retuning.
