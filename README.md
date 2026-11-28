@@ -58,3 +58,5 @@ The models use synthetic input parameters and are intended for computational ana
 ## MATLAB distribution study
 
 See [Radial Distribution Load Flow](radial-loadflow/) for the backward/forward sweep solver, load sweep plots and verification checks. Run the study and tests in base MATLAB.
+
+MATLAB Online execution of the combined five-bus load sweep confirmed eight numerical verification checks. The standalone invalid-input test remains unverified in MATLAB.
