@@ -1,6 +1,6 @@
 # Electrical Engineering Simulations
 
-Computational models for transformer performance, three-phase short-circuit analysis and distribution feeder voltage drop and power losses, implemented in Python and C++ using defined illustrative inputs.
+Computational models for transformer performance, three-phase short-circuit analysis and distribution feeder voltage drop and power losses, implemented in Python, C++ and MATLAB using defined illustrative inputs.
 
 [Engineering portfolio (PDF)](https://drive.google.com/file/d/10PyEAByxCzW850-u8awZEPhslYUn_F9J/view?usp=drivesdk) — includes graphs and mathematical methodology.
 
@@ -9,6 +9,7 @@ Computational models for transformer performance, three-phase short-circuit anal
 | Transformer performance | Python | 97.561% efficiency at rated load |
 | Three-phase fault analysis | C++17 | 4.6188 kA symmetrical RMS fault current |
 | Feeder voltage drop and losses | Python | 1.5935% voltage drop, 1200 W loss at 100 A |
+| [Five-bus radial distribution load flow](radial-loadflow/) | MATLAB | Voltage profiles, branch losses and load sensitivity |
 
 ## Project structure
 
@@ -53,3 +54,7 @@ The recorded verification results contain eight passing Python tests and six pas
 ## Scope
 
 The models use synthetic input parameters and are intended for computational analysis and demonstration. Actual equipment selection and protection design require validated installation data, applicable standards and qualified engineering review.
+
+## MATLAB distribution study
+
+See [Radial Distribution Load Flow](radial-loadflow/) for the backward/forward sweep solver, load sweep plots and verification checks. Run the study and tests in base MATLAB.
