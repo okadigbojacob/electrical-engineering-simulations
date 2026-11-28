@@ -64,4 +64,4 @@ MATLAB Online execution of the combined five-bus load sweep confirmed eight nume
 
 ## Simulink control systems study
 
-See [DC Motor Speed Control](simulink-dc-motor/) for the native model generator and verification routine. Native Simulink execution is pending.
+See [DC Motor Speed Control](simulink-dc-motor/) for the native model generator and verification routine. The equivalent combined script was executed in Simulink Online and all five verification checks passed.
